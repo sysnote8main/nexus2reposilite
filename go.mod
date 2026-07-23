@@ -1,4 +1,4 @@
-module github.com/sysnote8/nexus2reposilite
+module github.com/sysnote8main/nexus2reposilite
 
 go 1.26.3
 
